@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Parachute/Wing chevron symbol for SkyDive AI -->
+    <path
+        android:pathData="M24,44 C32,26 76,26 84,44 L72,49 C64,37 44,37 36,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="30"
+                android:endX="84"
+                android:endY="48"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF38BDF8" />
+                <item android:offset="1" android:color="#FF818CF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Diving spark core -->
+    <path
+        android:pathData="M54,43 L68,58 L58,58 L54,79 L50,58 L40,58 Z"
+        android:fillColor="#FFF8FAFC" />
+    <path
+        android:pathData="M54,46 L63,56 L56,56 L54,71 L52,56 L45,56 Z"
+        android:fillColor="#FF38BDF8" />
+    <!-- Guide lines -->
+    <path
+        android:pathData="M34,48 L48,57 M74,48 L60,57"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeColor="#AA38BDF8" />
+</vector>

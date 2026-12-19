@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyDive AI</string>
+    <string name="accessibility_service_label">SkyDive AI Autopilot</string>
+    <string name="accessibility_service_description">Lets SkyDive AI read the active screen layout and perform taps, typing, scrolling, and navigation ONLY when you start a SkyDive mission. You can pause or stop at any time.</string>
+</resources>
