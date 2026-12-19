@@ -13,6 +13,27 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Patch Kotlin 2.0 inline continue lines
+        run: |
+          python3 - <<'EOF'
+          patches = [
+              (
+                  "app/src/main/java/com/skydive/ai/ai/AiClient.kt",
+                  'val id = m.optString("id").ifBlank { continue }',
+                  'val id = m.optString("id")\n                            if (id.isBlank()) continue',
+              ),
+              (
+                  "app/src/main/java/com/skydive/ai/core/WorkspaceRepository.kt",
+                  'val name = fn.optString("name").trim().ifBlank { continue }',
+                  'val name = fn.optString("name").trim()\n            if (name.isBlank()) continue',
+              ),
+          ]
+          for path, old, new in patches:
+              text = open(path, "r", encoding="utf-8").read()
+              text = text.replace(old, new)
+              open(path, "w", encoding="utf-8").write(text)
+          EOF
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
